@@ -72,3 +72,13 @@
      - spilliams/renovate on feature branch with *no conditional wrapper* (`7d173698 <https://github.com/spilliams/renovate/commit/7d1736981f859929faf9ac27b397b7a94e845f68>`_)
      - ``minor``
      - When a ``minor`` update would require lockfile maintenance, Renovate on ``feat/13393-terragrunt-lockfiles`` will not automatically do the lockfile maintenance (no change to existing behavior).
+   * - `#16 <https://github.com/spilliams/terragrunt-renovate-test/pull/16>`_
+     - 2023-03-24 22:20Z
+     - spiliams/renovate on feature branch with *no conditional wrapper* (`5fa37874f <https://github.com/spilliams/renovate/commit/5fa37874fadce91e462ad78f95ef705611e923aa>`_)
+     - ``minor``
+     - 
+   * - `#17 <https://github.com/spilliams/terragrunt-renovate-test/pull/17>`_
+     - 2023-03-24 22:21Z
+     - spiliams/renovate on feature branch with *no conditional wrapper* (`5fa37874f <https://github.com/spilliams/renovate/commit/5fa37874fadce91e462ad78f95ef705611e923aa>`_)
+     - ``minor``
+     - 
