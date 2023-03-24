@@ -1,0 +1,42 @@
+.. list-table:: Test Cases
+   :header-rows: 1
+
+   * - PR
+     - Time
+     - Version
+     - Type
+     - Notes
+   * - `#3 <https://github.com/spilliams/terragrunt-renovate-test/pull/3>`_
+     - 2023-03-09 22:42Z
+     - ?
+     - ``lockfileMaintenance``
+     - 
+   * - `#4 <https://github.com/spilliams/terragrunt-renovate-test/pull/4>`_
+     - 2023-03-09 23:16Z
+     - ?
+     - ``lockfileMaintenance``
+     - 
+   * - `#5 <https://github.com/spilliams/terragrunt-renovate-test/pull/5>`_
+     - 2023-03-09 23:26Z
+     - ?
+     - ``lockfileMaintenance``
+     - 
+   * - `#6 <https://github.com/spilliams/terragrunt-renovate-test/pull/6>`_
+     - 2023-03-09 23:27Z
+     - ?
+     - ``lockfileMaintenance``
+     - 
+   * - `#7 <https://github.com/spilliams/terragrunt-renovate-test/pull/7>`_
+     - 2023-03-09 23:29Z
+     - spilliams/renovate on feature-branch with conditional wrapper (`480678ef <https://github.com/spilliams/renovate/commit/480678eff45d5ebf1de89624d8ecefab1e86e4ec>`_)
+     - ``lockfileMaintenance``
+     - 
+   * - `#14 <https://github.com/spilliams/terragrunt-renovate-test/pull/14>`_
+     - 2023-03-21 23:11Z
+     - spilliams/renovate on main (`623f2cadd <https://github.com/spilliams/renovate/commit/623f2cadd97a183c9d11bcb6fd1f20d43d99d5a1>`_)
+     - ``minor``
+     - When a `minor` update would require lockfile maintenance, Renovate on `main` will not automatically do the lockfile maintenance.
+   * - `#15 <https://github.com/spilliams/terragrunt-renovate-test/pull/15>`_
+     - 2023-03-21 23:22Z
+     - spilliams/renovate on feature branch with *no conditional wrapper* (`7d173698 <https://github.com/spilliams/renovate/commit/7d1736981f859929faf9ac27b397b7a94e845f68>`_)
+     - When a `minor` update would require lockfile maintenance, Renovate on `feat/13393-terragrunt-lockfiles` will not automatically do the lockfile maintenance (no change to existing behavior).
