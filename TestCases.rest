@@ -80,5 +80,5 @@
    * - `#17 <https://github.com/spilliams/terragrunt-renovate-test/pull/17>`_
      - 2023-03-24 22:21Z
      - spiliams/renovate on feature branch with *no conditional wrapper* (`5fa37874f <https://github.com/spilliams/renovate/commit/5fa37874fadce91e462ad78f95ef705611e923aa>`_)
-     - ``minor``
+     - ``lockfileMaintenance``
      - 
